@@ -394,3 +394,41 @@ Confirmed the successful creation of all five help topics — **Business Critica
 
 </p>
 <br />
+
+## Skills Developed
+
+### Help Desk Ticket Management
+
+Gained hands-on experience working within the osTicket platform by creating, managing, updating, and resolving support tickets throughout the ticket lifecycle.
+
+### Ticket Prioritization and SLA Awareness
+
+Practiced assigning ticket priorities and observing SLA requirements based on issue severity, business impact, and affected users.
+
+### User and Role Administration
+
+Configured and managed user accounts, agent roles, departments, and access permissions within the osTicket environment.
+
+### Department Routing and Escalation
+
+Simulated ticket escalation workflows by routing tickets between departments and assigning issues to appropriate support teams based on responsibility and scope.
+
+### Role-Based Access Control (RBAC)
+
+Observed how department assignments and permissions affect ticket visibility and agent access within the help desk environment.
+
+### Troubleshooting and Issue Resolution
+
+Worked through simulated support scenarios involving software, system access, and user issues while documenting actions and resolutions within tickets.
+
+### IT Service Management (ITSM) Fundamentals
+
+Developed familiarity with core ITSM concepts including ticket categorization, prioritization, escalation procedures, incident handling, and structured support workflows.
+
+### End-User Communication
+
+Practiced maintaining professional communication and documenting support actions clearly throughout the ticket resolution process.
+
+### Technical Documentation
+
+Created organized technical documentation using screenshots and written explanations to document administrative configurations and support workflows within osTicket.
