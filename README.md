@@ -242,7 +242,7 @@ Switched from the Admin Panel to the **Agent Panel** using the toggle in the top
 </p>
 <p>
 
-Navigated to **Agent Panel → Users → Add New User** to create customer (end-user) accounts. Users are the individuals who submit support tickets through the end-user portal at "http://localhost/osTicket".
+Navigated to **Agent Panel → Users → Add New User** to create customer (end-user) accounts. Users are the individuals who submit support tickets through the end-user portal at "localhost/osTicket".
 
 </p>
 <br />
